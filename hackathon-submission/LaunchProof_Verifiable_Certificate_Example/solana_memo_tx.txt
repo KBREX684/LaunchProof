@@ -1,0 +1,8 @@
+﻿https://explorer.solana.com/tx/5kgcaBd4DAK8kna5S7RY8iazM9f4K4dFhTto1xve7krbNjJHK1sZFQYLMcUoMtkiXnCrsUeZa9j6NpU6wpsKjgDj?cluster=devnet
+
+Signature:
+5kgcaBd4DAK8kna5S7RY8iazM9f4K4dFhTto1xve7krbNjJHK1sZFQYLMcUoMtkiXnCrsUeZa9j6NpU6wpsKjgDj
+
+Devnet RPC check:
+This transaction includes a Memo Program instruction with:
+LaunchProof:v1:91f9aed8339865c605f4f89e409062e83630f3c44a591e4fe90bad7416064499:signer:AHJZHQdMr7qFuxKN4j5gzTHs5jmYWrc5yCh8q86wErKs

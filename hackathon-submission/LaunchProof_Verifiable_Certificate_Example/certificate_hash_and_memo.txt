@@ -1,0 +1,4 @@
+﻿Certificate ID: cert-1777900212875
+Certificate hash: 91f9aed8339865c605f4f89e409062e83630f3c44a591e4fe90bad7416064499
+Memo format: LaunchProof:v1:91f9aed8339865c605f4f89e409062e83630f3c44a591e4fe90bad7416064499:signer:AHJZHQdMr7qFuxKN4j5gzTHs5jmYWrc5yCh8q86wErKs
+Signer wallet: AHJZHQdMr7qFuxKN4j5gzTHs5jmYWrc5yCh8q86wErKs

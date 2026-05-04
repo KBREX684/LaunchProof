@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="160" viewBox="0 0 640 160" fill="none">
+  <rect width="640" height="160" rx="28" fill="#F8F7F2"/>
+  <rect x="40" y="40" width="80" height="80" rx="18" fill="#FFFFFF" stroke="#111827" stroke-width="4"/>
+  <path d="M65 58h23l12 12v34H65V58Z" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 58v12h12" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M73 83l8 8 18-21" fill="none" stroke="#0F8F72" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 105h23" stroke="#111827" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+  <text x="148" y="87" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="760" letter-spacing="0">LaunchProof</text>
+  <text x="150" y="116" fill="#4B5563" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="1.6">BAGS FEE-SHARE INTENT, PUBLICLY CHECKABLE</text>
+</svg>

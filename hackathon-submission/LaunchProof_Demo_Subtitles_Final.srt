@@ -1,0 +1,55 @@
+﻿1
+00:00:00,100 --> 00:00:04,002
+LaunchProof records Bags fee-share intent
+before launch.
+
+2
+00:00:04,002 --> 00:00:10,462
+The launcher opens Preflight with token data,
+a creator wallet, and two Solana recipients.
+
+3
+00:00:10,462 --> 00:00:16,750
+Preflight checks BPS total, wallet validity,
+duplicates, and missing allocation.
+
+4
+00:00:16,750 --> 00:00:23,296
+The 6000 / 4000 split passes,
+and produces a Bags intent hash.
+
+5
+00:00:23,296 --> 00:00:29,899
+LaunchProof creates a Launch-Ready Certificate
+with its own SHA-256 certificate hash.
+
+6
+00:00:29,899 --> 00:00:35,958
+The certificate stores the launch-time split,
+the Bags intent hash, and the signer wallet.
+
+7
+00:00:35,958 --> 00:00:42,933
+The launcher signs a Solana Memo transaction.
+No custom Solana program is needed.
+
+8
+00:00:42,933 --> 00:00:49,707
+Verification reads the memo from Solana RPC
+and recomputes the local certificate hash.
+
+9
+00:00:49,707 --> 00:00:54,852
+The chain hash matches the local hash,
+and the memo signer matches the certificate.
+
+10
+00:00:54,852 --> 00:01:01,312
+FeeProof makes that evidence public:
+fee split, memo transaction, and verification status.
+
+11
+00:01:01,312 --> 00:01:05,750
+The Directory lists tokens whose certificate
+matches the chain record.
+

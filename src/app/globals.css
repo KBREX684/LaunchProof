@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f3f4f1;
+  color: #111827;
+  --lp-paper: #fffdf8;
+  --lp-ink: #111827;
+  --lp-muted: #6b7280;
+  --lp-line: #e5e7eb;
+  --lp-success: #0f766e;
+  --lp-warning: #b45309;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 248, 0.82), rgba(243, 244, 241, 0.96)),
+    #f3f4f1;
+  color: #111827;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+.wallet-adapter-button,
+[role="button"] {
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease,
+    color 160ms ease;
+}
+
+button:hover,
+.wallet-adapter-button:hover,
+[role="button"]:hover {
+  transform: translateY(-1px);
+}
+
+button:active,
+.wallet-adapter-button:active,
+[role="button"]:active {
+  transform: translateY(0);
+}
+
+.wallet-stable-slot {
+  display: flex;
+  min-width: 168px;
+  justify-content: flex-end;
+}
+
+.wallet-adapter-button {
+  height: 40px;
+  min-width: 168px;
+  justify-content: center;
+  border-radius: 6px !important;
+  background: #111827 !important;
+  color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.12) !important;
+}
+
+.wallet-adapter-dropdown {
+  min-width: 168px;
+}
+
+.wallet-adapter-dropdown-list {
+  border-radius: 8px !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  border-radius: 14px !important;
+}
+
+.lp-logo-mark {
+  display: inline-grid;
+  place-items: center;
+  color: #111827;
+  filter: drop-shadow(0 10px 22px rgba(17, 24, 39, 0.08));
+}
+
+.lp-logo-path {
+  stroke-dasharray: 52;
+  stroke-dashoffset: 0;
+  transition:
+    transform 180ms ease,
+    opacity 180ms ease;
+  transform-origin: center;
+}
+
+.group:hover .lp-logo-path {
+  opacity: 0.88;
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  button:hover,
+  .wallet-adapter-button:hover,
+  [role="button"]:hover,
+  .group:hover {
+    transform: none;
+  }
+}

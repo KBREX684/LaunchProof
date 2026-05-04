@@ -1,0 +1,7 @@
+Primary FeeProof page:
+https://aegis666.cloud/proof/demo-proof-1
+
+Local fallback:
+http://localhost:3000/proof/demo-proof-1
+
+The FeeProof route displays the seeded real devnet certificate example.

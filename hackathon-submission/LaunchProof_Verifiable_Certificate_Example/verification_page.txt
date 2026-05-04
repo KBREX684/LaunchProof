@@ -1,0 +1,5 @@
+Primary verification page:
+https://aegis666.cloud/certificate/cert-1777900212875
+
+Local fallback:
+http://localhost:3000/certificate/cert-1777900212875

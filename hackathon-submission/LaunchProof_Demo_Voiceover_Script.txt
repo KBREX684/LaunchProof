@@ -1,0 +1,21 @@
+﻿LaunchProof records Bags fee-share intent before launch.
+
+The launcher opens Preflight with token data, a creator wallet, and two Solana recipients.
+
+Preflight checks BPS total, wallet validity, duplicates, and missing allocation.
+
+The six thousand and four thousand basis point split passes, and produces a Bags intent hash.
+
+LaunchProof creates a Launch-Ready Certificate with its own SHA-256 certificate hash.
+
+The certificate stores the launch-time split, the Bags intent hash, and the signer wallet.
+
+The launcher signs a Solana Memo transaction. No custom Solana program is needed.
+
+Verification reads the memo from Solana RPC and recomputes the local certificate hash.
+
+The chain hash matches the local hash, and the memo signer matches the certificate.
+
+FeeProof makes that evidence public: fee split, memo transaction, and verification status.
+
+The Directory lists tokens whose certificate matches the chain record.
